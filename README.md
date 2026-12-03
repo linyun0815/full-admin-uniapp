@@ -111,7 +111,7 @@ full-ui-uniapp
 | `pages-pay` | 支付管理 |
 | `pages-mp` | 公众号管理 |
 | `pages-iot` | 物联网 |
-| `pages-ai` | 人工智能 |
+| `pages-ai1` | 人工智能（AI Agent 平台） |
 | `pages-im` | 即时通讯（含音视频通话） |
 | `pages-statistics` | 统计中心 |
 
